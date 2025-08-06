@@ -1,0 +1,113 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #f8f8f8;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.share-btn {
+    position: relative;
+    padding: 25px;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 50px;
+    background-color: #eee;
+    transition: all 0.3s ease;
+}
+
+.text-share-btn {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+    font-size: 18px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+    z-index: 1;
+    transition: all 1s ease .2s;
+}
+
+.share-btn:hover .text-share-btn {
+    left: -100%;
+}
+
+.share-list {
+    display: flex;
+    font-size: 30px;
+    list-style: none;
+}
+
+.share-list .share-links a {
+    display: inline-block;
+    color: #000;
+    padding: 0 17px;
+    text-decoration: none;
+    transform: scale(0);
+    transition: transform 0.5s;
+}
+
+.share-btn:hover .share-links a {
+    transform: scale(1);
+}
+
+.share-list .share-links:nth-child(5) a {
+    color: #25D366;
+    transition-delay: 0.5s;
+}
+
+.share-list .share-links:nth-child(4) a {
+    color: #1877F2;
+    transition-delay: 0.35s;
+}
+
+.share-list .share-links:nth-child(3) a {
+    background: linear-gradient(115deg, #f9ce34, #ee2a7b, #6228d7);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition-delay: 0.2s;
+}
+
+.share-list .share-links:nth-child(2) a {
+    color: #000;
+    transition-delay: 0.15s;
+}
+
+.share-list .share-links:nth-child(1) a {
+    color: #0088CC;
+    transition-delay: 0.05s;
+}
+
+.share-btn:hover .share-links:nth-child(5) a {
+    transition-delay: 0.3s;
+}
+
+.share-btn:hover .share-links:nth-child(4) a {
+    transition-delay: 0.45s;
+}
+
+.share-btn:hover .share-links:nth-child(3) a {
+    transition-delay: 0.6s;
+}
+
+.share-btn:hover .share-links:nth-child(2) a {
+    transition-delay: 0.75s;
+}
+
+.share-btn:hover .share-links:nth-child(1) a {
+    transition-delay: 0.9s;
+}
